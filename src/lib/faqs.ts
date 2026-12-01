@@ -8,6 +8,7 @@ const base = [
   { q: "How is it delivered?", a: "By truck, then set in place with a tilt-bed, forklift or crane, depending on the unit and the site. You need clear access for the truck and room to unload." },
   { q: "Can I change the layout?", a: "Yes. Our units are starting points. Door and window positions, room layout, finishes and fittings can all be changed, and fully custom builds are welcome." },
   { q: "What is included in the price?", a: "The finished unit: framing, insulation, wall and ceiling panels, flooring, wiring, lighting, outlets, doors, windows and exterior paint. Delivery, site preparation and the power connection are quoted separately because they depend on your site." },
+  { q: "What are your payment terms?", a: "For our container offices and builds: 50% down to get started, and 50% upon completion and inspection." },
   { q: "How secure is it?", a: "A container is a steel box built to be locked. We fit steel entry doors, can add security screens over the windows, and keep the original lockable cargo doors on storage bays." },
   { q: "Will it rust?", a: "Containers are made from weathering steel designed for years at sea. We treat any cut edges, then prime and paint the exterior. Like any steel building, it benefits from a repaint as part of long-term maintenance." },
   { q: "Can I add to it later?", a: "Yes. Units can be placed side by side or stacked, and we plan for future additions if you tell us at the design stage." },

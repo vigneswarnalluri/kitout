@@ -31,12 +31,16 @@ export const pending = {
   showLeaseToOwn: true,
 };
 
+// Approved by Rick on 2026-12-01. Applies to container offices and builds.
+export const paymentTerms = "Payment terms: 50% down to get started, and 50% upon completion and inspection.";
+
 export const emptyContainerLine =
   "Need just the box? New one-trip 20 ft containers from $3,500 and 40 ft high-cubes from $4,850 — call (256) 227-9757 for current stock and delivery.";
 
 export const nav = [
   { label: "Home", href: "/" },
   { label: "Units", href: "/models" },
+  { label: "Hardscapes", href: "/hardscapes" },
   { label: "How It Works", href: "/process" },
   { label: "About", href: "/about" },
   { label: "FAQ", href: "/faq" },

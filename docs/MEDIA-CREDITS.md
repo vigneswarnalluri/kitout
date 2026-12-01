@@ -3,9 +3,21 @@
 ## Photos (`public/images/builds/`)
 
 All images were supplied by the client: the 40ft combo office and storage build,
-the two-storey stacked office (a unit Kit Out owns, not a customer build), the grey 40ft all-office unit and the cream modular office image. Location data and other camera metadata were removed from the published copies.
+the two-storey stacked office (a unit Kit Out owns, not a customer build), and the grey 40ft all-office unit (built for SBS; the full-length exterior and finished interior shots were added on 2026-12-01). Location data and other camera metadata were removed from the published copies.
 
-The cream modular office image (`modular-office.jpg`, supplied as `image.png`) looks like a render rather than a photo of a real unit, so the site labels it as an illustration. Rick to confirm what it is, or supply a real photo of a 20ft build to replace it.
+The cream modular office render (`image.png`) has been removed at Rick's request. There is no 20ft photo yet, so the Office 20 page shows the 40ft SBS office (`sbs-office-exterior.jpg`), labelled "Shown: our 40ft all-office build". Replace it when Rick supplies a 20ft photo.
+
+## Hardscape photos (`public/images/hardscapes/`)
+
+Rosetta Hardscapes product photos, taken from RCM Alabama's product pages (rcmalabama.com/kodah, /heartwood, /grand-ledge) at Rick's direction; Kit Out offers these products through RCM Alabama. The originals are in `client-originals/rosetta/`. The page credits RCM Alabama and Rosetta Hardscapes.
+
+| File | Source |
+| --- | --- |
+| kodah-terrace.jpg | RCM Kodah page (also the hero photo on Rick's offer sheet) |
+| kodah-raised-bed.jpg | RCM Kodah page |
+| heartwood-wall.jpg | RCM Heartwood page |
+| grand-ledge-wall.jpg | RCM Grand Ledge page |
+| kodah-fire-pit.jpg | RCM Kodah page (also on Rick's offer sheet) |
 
 The hero image (`public/images/brand/hero-container.jpg`) is the client's branding image of a Kit Out container.
 

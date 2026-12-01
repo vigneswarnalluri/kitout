@@ -34,11 +34,11 @@ export type Model = {
   priceValue?: number;
   /** Monthly lease-to-own figure, shown when pending.showLeaseToOwn is true. Approved 2026-11-19. */
   lease?: string;
-  /** The lead image is an illustration, not a photo of a finished unit. */
-  illustration?: boolean;
+  /** Replaces the size on the photo label, e.g. when the photo shows a different unit. */
+  plate?: string;
 };
 
-export const plateText = (m: Model) => (m.illustration ? `${m.size} · Illustration` : m.size);
+export const plateText = (m: Model) => m.plate ?? m.size;
 
 /** The price line for cards and unit pages, with the lease-to-own figure when there is one. */
 export const priceText = (m: Model) => {
@@ -54,9 +54,10 @@ export const models: Model[] = [
     name: "Office 20",
     seoTitle: "Office 20: 20 ft Shipping Container Office",
     tag: "Modular office · 20ft",
-    project: "modular",
-    photo: "modular-office",
-    illustration: true,
+    // No 20 ft photo yet: the lead photo is the finished 40 ft all-office build, labelled as such.
+    project: "office40",
+    photo: "sbs-office-exterior",
+    plate: "Shown: our 40ft all-office build",
     price: "From $19,995",
     priceValue: 19995,
     lease: "$995/mo",

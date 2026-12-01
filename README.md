@@ -21,6 +21,7 @@ src/
   app/                    pages and routes
     page.tsx              home
     models/               unit list and one page per unit (/models/<slug>)
+    hardscapes/           Rosetta Hardscapes blocks (walls, fire pits, outdoor living)
     process/ about/ faq/ contact/
     api/quote/route.ts    receives quote requests and emails them
     globals.css           all styles
@@ -79,8 +80,8 @@ call or email instead.
 ## Still placeholder
 
 - Showreel video (stock footage; see `docs/MEDIA-CREDITS.md`).
-- The cream modular office image (Office 20) is labelled as an illustration. Rick is sending a real
-  build photo to replace it.
+- Office 20 has no 20ft photo yet. It shows the 40ft SBS office, labelled "Shown: our 40ft
+  all-office build" (`plate` in `src/lib/models.ts`). Swap in a 20ft photo when Rick sends one.
 
 ## Prices and lease-to-own
 
@@ -89,4 +90,11 @@ Approved by Rick on 2026-11-19. Unit prices and monthly lease figures are in `sr
 `src/app/models/page.tsx`; the lease FAQ answer is in `src/lib/faqs.ts`. To hide them again, turn
 off `showPrices` or `showLeaseToOwn` in `pending` in `src/lib/site.ts`.
 
-No deposit or payment terms anywhere until Rick confirms them.
+Payment terms (approved 2026-12-01) are `paymentTerms` in `src/lib/site.ts`, shown on unit pages, plus
+the FAQ (`src/lib/faqs.ts`) and the Process page.
+
+## Hardscapes
+
+`/hardscapes` lists the Rosetta Hardscapes blocks Kit Out offers through RCM Alabama. Text is in
+`src/lib/hardscapes.ts`, photos in `public/images/hardscapes/`. The offer sheet's material prices
+(base stone, topsoil and so on) are not on the site.

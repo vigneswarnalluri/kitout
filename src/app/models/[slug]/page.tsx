@@ -7,6 +7,7 @@ import PhotoGallery from "@/components/sections/PhotoGallery";
 import QuoteForm from "@/components/sections/QuoteForm";
 import { photos } from "@/lib/media";
 import { getModel, models, photoAlt, plateText, priceText } from "@/lib/models";
+import { paymentTerms } from "@/lib/site";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, pageMeta, unitSchema } from "@/lib/seo";
 
@@ -157,7 +158,7 @@ export default async function ModelPage({ params }: Params) {
           <div className="container">
             <span className="eyebrow">Photos</span>
             <div className="divider" />
-            <h2 className="section-heading">This build, inside and out.</h2>
+            <h2 className="section-heading">{model.plate ? "Our finished 40ft office, inside and out." : "This build, inside and out."}</h2>
             <PhotoGallery only={model.project} />
           </div>
         </section>
@@ -169,6 +170,7 @@ export default async function ModelPage({ params }: Params) {
             <h2>Request a quote for the {model.name}</h2>
             <p>Tell us where it is going and we will send a written price and delivery estimate.</p>
             <QuoteForm defaultModel={model.name} />
+            <p className="note">{paymentTerms}</p>
           </div>
         </div>
       </section>

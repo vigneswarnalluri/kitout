@@ -70,6 +70,7 @@ export default function QuoteForm({ defaultModel = "" }: { defaultModel?: string
               </option>
             ))}
             <option value="Empty container">Empty container</option>
+            <option value="Rosetta hardscapes">Rosetta hardscapes (walls, fire pits, outdoor living)</option>
             <option value="Custom">Custom build</option>
           </select>
         </label>
@@ -82,6 +83,7 @@ export default function QuoteForm({ defaultModel = "" }: { defaultModel?: string
             <option>Storage</option>
             <option>Office and storage</option>
             <option>Container home</option>
+            <option>Backyard or outdoor living</option>
             <option>Retail, sales or hospitality</option>
             <option>Other</option>
           </select>
