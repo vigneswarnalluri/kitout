@@ -7,7 +7,7 @@ import PhotoGallery from "@/components/sections/PhotoGallery";
 import QuoteForm from "@/components/sections/QuoteForm";
 import { photos } from "@/lib/media";
 import { getModel, models, photoAlt, plateText, priceText } from "@/lib/models";
-import { paymentTerms } from "@/lib/site";
+import { financeHref, paymentTerms } from "@/lib/site";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, pageMeta, unitSchema } from "@/lib/seo";
 
@@ -55,6 +55,9 @@ export default async function ModelPage({ params }: Params) {
         </a>
         <a href="#quote" className="btn btn-gold">
           Request a Quote
+        </a>
+        <a href={financeHref} className="btn btn-outline-white" target="_blank" rel="noopener">
+          Apply for Financing
         </a>
       </PageHero>
 

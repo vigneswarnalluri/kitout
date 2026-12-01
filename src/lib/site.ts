@@ -26,6 +26,10 @@ export const site = {
 // Rick approved prices and lease-to-own on 2026-11-19.
 // showPrices: unit prices (models.ts `price`) and the empty-container prices.
 // showLeaseToOwn: the lease-to-own line on the homepage and the FAQ answer.
+// Kit Out's Acorn Finance pre-qualification link (Rick, 2026-12-01). It carries the dealer code
+// d=EG5R8, so applications land in Kit Out's Acorn account. Keep the query string exactly as is.
+export const financeHref = "https://www.acornfinance.com/pre-qualify/?d=EG5R8&utm_medium=web_pre_qual_banner";
+
 export const pending = {
   showPrices: true,
   showLeaseToOwn: true,

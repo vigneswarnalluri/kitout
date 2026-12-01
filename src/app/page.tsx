@@ -6,7 +6,7 @@ import ModelExplorer from "@/components/sections/ModelExplorer";
 import PhotoGallery from "@/components/sections/PhotoGallery";
 import Showreel from "@/components/sections/Showreel";
 import { models } from "@/lib/models";
-import { emptyContainerLine, pending, site } from "@/lib/site";
+import { emptyContainerLine, financeHref, pending, site } from "@/lib/site";
 
 const stats = [
   { value: `${models.length}`, label: "Unit types to start from" },
@@ -228,7 +228,13 @@ export default function HomePage() {
         <MarqueeRow items={usesB} reverse />
         {pending.showLeaseToOwn ? (
           <div className="container">
-            <p className="units-note">Lease-to-own available on our offices, from $995/mo — ask us for terms.</p>
+            <p className="units-note">
+              Lease-to-own available on our offices, from $995/mo — ask us for terms. Prefer to finance?{" "}
+              <a href={financeHref} target="_blank" rel="noopener">
+                Apply with Acorn Finance
+              </a>
+              .
+            </p>
           </div>
         ) : null}
       </section>

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { nav, site } from "@/lib/site";
+import { financeHref, nav, site } from "@/lib/site";
 import { models } from "@/lib/models";
 
 export default function Footer() {
@@ -45,6 +45,11 @@ export default function Footer() {
             <li>
               <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer">
                 WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href={financeHref} target="_blank" rel="noopener">
+                Financing (Acorn Finance)
               </a>
             </li>
             <li>
