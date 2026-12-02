@@ -82,6 +82,8 @@ call or email instead.
 - Showreel video (stock footage; see `docs/MEDIA-CREDITS.md`).
 - Office 20 has no 20ft photo yet. It shows the 40ft SBS office, labelled "Shown: our 40ft
   all-office build" (`plate` in `src/lib/models.ts`). Swap in a 20ft photo when Rick sends one.
+  Rick confirmed (2026-12-02) that the entry canopy light and sliding window are not standard on
+  20ft builds, so they are no longer listed.
 
 ## Prices and lease-to-own
 
@@ -97,4 +99,5 @@ the FAQ (`src/lib/faqs.ts`) and the Process page.
 
 `/hardscapes` lists the Rosetta Hardscapes blocks Kit Out offers through RCM Alabama. Text is in
 `src/lib/hardscapes.ts`, photos in `public/images/hardscapes/`. The offer sheet's material prices
-(base stone, topsoil and so on) are not on the site.
+(base stone, topsoil and so on) stay off the site: Rick quotes them per job (confirmed
+2026-12-02). He also approved the "made in the Birmingham area" wording.

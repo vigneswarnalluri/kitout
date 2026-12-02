@@ -63,7 +63,7 @@ export const models: Model[] = [
     lease: "$995/mo",
     size: "1 × 20ft container",
     short: "160 sq ft",
-    summary: "A compact, self-contained office in a single 20-foot container, with a steel entry door, canopy light and window.",
+    summary: "A compact, self-contained office in a single 20-foot container, with a steel entry door and climate control.",
     intro:
       "The Office 20 turns one 20-foot container into a finished, insulated office. It moves on a standard truck or with a forklift, and keeps its original cargo doors for loading furniture and equipment.",
     facts: [
@@ -71,7 +71,7 @@ export const models: Model[] = [
       { label: "Floor area", value: "160 sq ft" },
       { label: "Layout", value: "Single office" },
     ],
-    tags: ["Forklift pockets", "Entry canopy with light", "Sliding window", "Cargo doors kept"],
+    tags: ["Forklift pockets", "Steel entry door", "Mini-split air conditioning", "Cargo doors kept"],
     uses: ["Job-site office", "Gatehouse or check-in point", "Small sales office", "Remote workspace"],
     why: [
       { title: "Small footprint", text: "Fits where a trailer or site-built office will not, on a simple level base." },
@@ -85,10 +85,11 @@ export const models: Model[] = [
       { label: "Layout", value: "Single office" },
       { label: "Structure", value: "Steel container shell with framed interior" },
       { label: "Insulation", value: "Spray foam" },
-      { label: "Entry", value: "Steel door with canopy and light" },
+      { label: "Entry", value: "Steel door" },
+      { label: "Heating and cooling", value: "Mini-split unit" },
     ],
-    included: ["Framed and insulated interior", "Wall and ceiling panels", "Wiring, LED lighting and outlets", "Steel entry door with canopy light", "Sliding window", "Mini-split air conditioning", "Exterior paint"],
-    upgrades: ["Window security screen", "Built-in desk and shelving", "Custom paint color"],
+    included: ["Framed and insulated interior", "Wall and ceiling panels", "Wiring, LED lighting and outlets", "Steel entry door", "Mini-split air conditioning", "Exterior paint"],
+    upgrades: ["Window with security screen", "Built-in desk and shelving", "Custom paint color"],
   },
   {
     slug: "office-40",
