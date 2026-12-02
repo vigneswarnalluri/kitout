@@ -54,10 +54,8 @@ export const models: Model[] = [
     name: "Office 20",
     seoTitle: "Office 20: 20 ft Shipping Container Office",
     tag: "Modular office · 20ft",
-    // No 20 ft photo yet: the lead photo is the finished 40 ft all-office build, labelled as such.
-    project: "office40",
-    photo: "sbs-office-exterior",
-    plate: "Shown: our 40ft all-office build",
+    project: "office20",
+    photo: "office20-exterior",
     price: "From $19,995",
     priceValue: 19995,
     lease: "$995/mo",

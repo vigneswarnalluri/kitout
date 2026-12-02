@@ -80,10 +80,11 @@ call or email instead.
 ## Still placeholder
 
 - Showreel video (stock footage; see `docs/MEDIA-CREDITS.md`).
-- Office 20 has no 20ft photo yet. It shows the 40ft SBS office, labelled "Shown: our 40ft
-  all-office build" (`plate` in `src/lib/models.ts`). Swap in a 20ft photo when Rick sends one.
-  Rick confirmed (2026-12-02) that the entry canopy light and sliding window are not standard on
-  20ft builds, so they are no longer listed.
+
+## Office 20
+
+Office 20 leads with Rick's photo of a finished 20ft office (2026-12-02). Rick also confirmed that
+the entry canopy light and sliding window are not standard on 20ft builds, so they are not listed.
 
 ## Prices and lease-to-own
 

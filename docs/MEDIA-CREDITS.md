@@ -5,7 +5,7 @@
 All images were supplied by the client: the 40ft combo office and storage build,
 the two-storey stacked office (a unit Kit Out owns, not a customer build), and the grey 40ft all-office unit (built for SBS; the full-length exterior and finished interior shots were added on 2026-12-01). Location data and other camera metadata were removed from the published copies.
 
-The cream modular office render (`image.png`) has been removed at Rick's request. There is no 20ft photo yet, so the Office 20 page shows the 40ft SBS office (`sbs-office-exterior.jpg`), labelled "Shown: our 40ft all-office build". Replace it when Rick supplies a 20ft photo.
+The cream modular office render (`image.png`) has been removed at Rick's request. On 2026-12-02 Rick supplied a photo of a finished 20ft office (`office20-exterior.jpg`, original in `client-originals/builds-batch-4-office20/`), which now leads the Office 20 page. The SBS photos stay in the 40ft all-office gallery.
 
 ## Hardscape photos (`public/images/hardscapes/`)
 

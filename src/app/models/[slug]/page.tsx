@@ -161,7 +161,7 @@ export default async function ModelPage({ params }: Params) {
           <div className="container">
             <span className="eyebrow">Photos</span>
             <div className="divider" />
-            <h2 className="section-heading">{model.plate ? "Our finished 40ft office, inside and out." : "This build, inside and out."}</h2>
+            <h2 className="section-heading">This build, inside and out.</h2>
             <PhotoGallery only={model.project} />
           </div>
         </section>

@@ -4,6 +4,7 @@
 // Each build is one filter tab in the gallery.
 export const projects = [
   { key: "stack", label: "Two-story office" },
+  { key: "office20", label: "20ft office" },
   { key: "office40", label: "40ft all-office" },
   { key: "combo", label: "40ft office + storage" },
 ] as const;
@@ -11,6 +12,7 @@ export const projects = [
 export type Photo = { file: string; project: (typeof projects)[number]["key"]; w: number; h: number; alt: string; caption: string };
 
 export const photos: Photo[] = [
+  { file: "office20-exterior", project: "office20", w: 1206, h: 904, alt: "Finished gray 20-foot container office with a steel door, a window and an air conditioner on the end wall", caption: "20ft office, finished for a customer" },
   { file: "stack-deck", project: "stack", w: 1206, h: 1609, alt: "Two-story stacked container office in dark gray, with glazed doors, a balcony and a wide composite deck", caption: "Two-story stacked office with deck" },
   { file: "office40-exterior", project: "office40", w: 945, h: 760, alt: "Gray 40-foot container office with two windows, a steel door and a mini-split air conditioner", caption: "40ft all-office unit, exterior" },
   { file: "build-exterior", project: "combo", w: 1206, h: 1608, alt: "Cream 40-foot container with a door, window and wall-mounted mini-split air conditioner", caption: "Combo unit: finished exterior with mini-split" },
