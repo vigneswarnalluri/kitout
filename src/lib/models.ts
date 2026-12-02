@@ -69,7 +69,7 @@ export const models: Model[] = [
       { label: "Floor area", value: "160 sq ft" },
       { label: "Layout", value: "Single office" },
     ],
-    tags: ["Forklift pockets", "Steel entry door", "Mini-split air conditioning", "Cargo doors kept"],
+    tags: ["Forklift pockets", "Steel entry door", "Air conditioning", "Cargo doors kept"],
     uses: ["Job-site office", "Gatehouse or check-in point", "Small sales office", "Remote workspace"],
     why: [
       { title: "Small footprint", text: "Fits where a trailer or site-built office will not, on a simple level base." },
@@ -84,9 +84,9 @@ export const models: Model[] = [
       { label: "Structure", value: "Steel container shell with framed interior" },
       { label: "Insulation", value: "Spray foam" },
       { label: "Entry", value: "Steel door" },
-      { label: "Heating and cooling", value: "Mini-split unit" },
+      { label: "Cooling", value: "Air conditioning" },
     ],
-    included: ["Framed and insulated interior", "Wall and ceiling panels", "Wiring, LED lighting and outlets", "Steel entry door", "Mini-split air conditioning", "Exterior paint"],
+    included: ["Framed and insulated interior", "Wall and ceiling panels", "Wiring, LED lighting and outlets", "Steel entry door", "Air conditioning", "Exterior paint"],
     upgrades: ["Window with security screen", "Built-in desk and shelving", "Custom paint color"],
   },
   {
