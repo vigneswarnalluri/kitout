@@ -1,0 +1,6 @@
+# Send the old Netlify address to the real domain, so search engines see one site.
+[[redirects]]
+  from = "https://kitoutcontainer.netlify.app/*"
+  to = "https://kitoutcontainer.com/:splat"
+  status = 301
+  force = true

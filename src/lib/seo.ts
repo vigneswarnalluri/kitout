@@ -3,9 +3,9 @@ import { faqs } from "./faqs";
 import type { Model } from "./models";
 import { pending, site } from "./site";
 
-// The address search engines should treat as the real one. Set NEXT_PUBLIC_SITE_URL in Netlify
-// once kitoutcontainer.com points at this site; until then the Netlify address is the live one.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://kitoutcontainer.netlify.app").replace(/\/$/, "");
+// The address search engines should treat as the real one. kitoutcontainer.com has pointed at
+// this site since 2026-12-12; NEXT_PUBLIC_SITE_URL can override it, e.g. for a test copy.
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://kitoutcontainer.com").replace(/\/$/, "");
 
 export const abs = (path = "/") => `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 

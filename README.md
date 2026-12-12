@@ -3,7 +3,10 @@
 Marketing site for Kit Out Container Co.: container offices, office and storage combos, and
 stacked builds. Built with Next.js (App Router) and TypeScript, styled with plain CSS.
 
-Live site: https://kitoutcontainer.netlify.app (Netlify redeploys on every push to `main`).
+Live site: https://kitoutcontainer.com (Netlify redeploys on every push to `main`). The DNS is
+managed at Wix: an A record to `75.2.60.5` and a `www` CNAME to `kitoutcontainer.netlify.app`.
+Leave the MX, TXT, `resend._domainkey`, `send` and `_dmarc` records alone: they carry the Google
+Workspace email and the quote-form email. The old netlify.app address redirects to the domain.
 
 ## Run it
 
