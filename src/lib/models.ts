@@ -28,7 +28,7 @@ export type Model = {
   specs: { label: string; value: string }[];
   included: string[];
   upgrades: string[];
-  /** Price line, shown when pending.showPrices is true in site.ts. Approved by Rick on 2026-11-19. */
+  /** Price line, shown when pending.showPrices is true in site.ts. Approved by Rick on 2026-11-19; Combo 40 promo price from 2026-12-16. */
   price?: string;
   /** Number for structured data, in US dollars. Leave out when the unit is priced to order. */
   priceValue?: number;
@@ -136,8 +136,8 @@ export const models: Model[] = [
     tag: "Office + storage · 40ft",
     project: "combo",
     photo: "build-exterior",
-    price: "$24,950",
-    priceValue: 24950,
+    price: "$22,995",
+    priceValue: 22995,
     lease: "$1,195/mo",
     pos: "50% 62%",
     size: "1 × 40ft container",
